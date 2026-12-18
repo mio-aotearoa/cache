@@ -9,11 +9,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797590712,
-        "narHash": "sha256-t00fbonEwi6XMRqDKlvUOjzBsOFTLblAz6/o2AWqzeo=",
+        "lastModified": 1797630028,
+        "narHash": "sha256-wo+jrbr62xZ2ErpTcnNWGmt5VfLJR+nL6xMOzJf0YH8=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "3784590806602116df3db2933e8c31978c93afa6",
+        "rev": "1de996c75bcd30051449acc700a937b11b0d8813",
         "type": "github"
       },
       "original": {
@@ -370,11 +370,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797584343,
-        "narHash": "sha256-sMoC2UO+KWLLKz5pDGG8UV2L4aQ0SDpsj+Q85QPpnTE=",
+        "lastModified": 1797619852,
+        "narHash": "sha256-uv9KXuvoxMy1tKPeR46zsC0hDvaE2w7+R/U9n/w44Yc=",
         "ref": "refs/heads/development",
-        "rev": "5df4759b810c8dff90729e635ead9a37a979388e",
-        "revCount": 1902,
+        "rev": "e986ae1a97fda5b89dbbebc462393d34009ba385",
+        "revCount": 1903,
         "type": "git",
         "url": "https://github.com/Jovian-Experiments/Jovian-NixOS.git"
       },
@@ -522,11 +522,11 @@
     },
     "nixpkgs-staging": {
       "locked": {
-        "lastModified": 1797601012,
-        "narHash": "sha256-L8dfhS3u/2ylf2WWq1oRE3cUyS7VOSEWHCArcriyXDk=",
+        "lastModified": 1797627859,
+        "narHash": "sha256-lEXdWCPIxsn+BOj3H7aqJ8EZKu1yf7z17vX54j4LiDE=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "02e6b18bbfd28ec96dbd2fffdd36b9be3b3c58dc",
+        "rev": "e2802ce2f712ab085ed5374f9daa0bb79b577f83",
         "type": "github"
       },
       "original": {
@@ -538,11 +538,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797614722,
-        "narHash": "sha256-KdJqenffYRFZ0v9mGzYVsY6YCa2xumsqk4dklKK8Qwg=",
+        "lastModified": 1797629875,
+        "narHash": "sha256-TVw/YoksQJ+2cxadN3aT4LRQ/34clmtXfM7eG/jQYcw=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "aa0497163d1d0b6cb19dadef1a2ce875fefeab27",
+        "rev": "c53f8c9a0f34bbf9c8658f64bbe7d4f190009291",
         "type": "github"
       },
       "original": {
@@ -576,11 +576,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797614872,
-        "narHash": "sha256-yW4J9Zc59XymWCzo+PW9+cbtnwDfyPyZ5ES8YFF3RS0=",
+        "lastModified": 1797630272,
+        "narHash": "sha256-9TphHpvWKTgNLtxGEqiY5UTSeuWfUhBDOBqWHznr1IU=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "3749cb6203001d0021a944ea4f5b71f266f2fd24",
+        "rev": "db2f8dd93c547eb08b98bafeb49a1092433c9ebe",
         "type": "github"
       },
       "original": {
